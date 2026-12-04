@@ -12,7 +12,7 @@ public class EmployeeController {
     }
     @GetMapping("/employees/{id}")
     public String getEmployeeById(@PathVariable("id") int id){
-        return id;
+        return id+"";
     }
 
 }
