@@ -10,6 +10,9 @@ public class EmployeeController {
     public String getEmployeeName(@RequestParam String name){
         return name;
     }
-
+    @GetMapping("/employees/{id}")
+    public String getEmployeeById(@PathVariable("id") int id){
+        return id;
+    }
 
 }
