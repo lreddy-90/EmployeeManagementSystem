@@ -1,5 +1,7 @@
 package com.example.EmployeeManagementSystem.controller;
 
+import com.example.EmployeeManagementSystem.model.Employee;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -13,6 +15,11 @@ public class EmployeeController {
     @GetMapping("/employees/{id}")
     public String getEmployeeById(@PathVariable("id") int id){
         return id+"";
+    }
+
+    @PostMapping("/employees")
+    public Employee getEmployeeInfo(@Valid Employee employee){
+        return employee;
     }
 
 }
