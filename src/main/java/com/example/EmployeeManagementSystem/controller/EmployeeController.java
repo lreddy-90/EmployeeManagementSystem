@@ -4,7 +4,6 @@ import com.example.EmployeeManagementSystem.model.Employee;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
-import static org.springframework.data.jpa.domain.AbstractPersistable_.id;
 
 @RestController
 @RequestMapping("/api")
